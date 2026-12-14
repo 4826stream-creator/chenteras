@@ -1,0 +1,24 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Cotizacion Taller",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "CHENTERAS",
+  "start_url": "https://precious-twilight-dc0d00.netlify.app",
+  "theme_color": "#ffffff",
+  "id": "COTIZACION CHENTERAS",
+  "description": "COTIZACION DE REPARACIONES DEL TALLER MECANICO",
+  "lang": "es",
+  "display_override": [
+    "standalone",
+    "fullscreen",
+    "window-controls-overlay"
+  ],
+  "categories": [
+    "cars",
+    "developer",
+    "education"
+  ]
+}
